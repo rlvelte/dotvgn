@@ -3,7 +3,14 @@
     <File Path="Directory.Build.props" />
     <File Path="Directory.Build.targets" />
     <File Path="Directory.Packages.props" />
+    <File Path="dotnet-tools.json" />
+    <File Path="global.json" />
     <File Path="Makefile" />
+  </Folder>
+  <Folder Name="/Configuration/Scripts/">
+    <File Path="scripts\publish.ps1" />
+    <File Path="scripts\publish.sh" />
+    <File Path="scripts\rpm.sh" />
   </Folder>
   <Folder Name="/Documentation/">
     <File Path="docs/docfx.json" />
@@ -18,11 +25,6 @@
     <Project Path="source/DotVgn.Analyzers/DotVgn.Analyzers.csproj" />
     <Project Path="source/DotVgn.Common/DotVgn.Common.csproj" />
     <Project Path="source\DotVgn.Client\DotVgn.Client.csproj" />
-  </Folder>
-  <Folder Name="/Scripts/">
-    <File Path="scripts\publish.ps1" />
-    <File Path="scripts\publish.sh" />
-    <File Path="scripts\rpm.sh" />
   </Folder>
   <Folder Name="/Tests/">
     <Project Path="tests/DotVgn.Tests.Analyzers/DotVgn.Tests.Analyzers.csproj" />
